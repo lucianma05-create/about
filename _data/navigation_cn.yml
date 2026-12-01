@@ -14,5 +14,8 @@ main:
   - title: "教育经历"
     url: "#educations"
 
+  - title: "学术服务"
+    url: "#services"
+
   - title: "联系方式"
     url: "#contact-me"

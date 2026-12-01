@@ -84,6 +84,10 @@ My research interests include **Large Language Models**, **Reinforcement Learnin
 - *2025.09 - Present*, M.E. in CS, School of Computer Science, Northwestern Polytechnical University
 - *2021.09 - 2025.06*, B.E. in CS, Honors College, Northwestern Polytechnical University
 
+<h2 id="services">🎖️ Academic Service</h2>
+
+- **Reviewer** for The ACM Web Conference (WWW), International Conference on Learning Representations (ICLR), AAAI Conference on Artificial Intelligence (AAAI), and [ACL Rolling Review (ARR)](https://aclrollingreview.org/), the shared review mechanism for ACL/EMNLP/NAACL.
+
 <h2 id="contact-me">📩 Contact Me</h2>
 
 Welcome to contact me if you share similar academic interests. I am looking forward to in-depth discussions and potential collaborations with you.

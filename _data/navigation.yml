@@ -14,5 +14,8 @@ main:
   - title: "Educations"
     url: "#educations"
 
+  - title: "Service"
+    url: "#services"
+
   - title: "Contact Me"
     url: "#contact-me"

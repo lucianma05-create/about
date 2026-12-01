@@ -82,6 +82,10 @@ lang: cn
 - *2025.09 - 至今*, 计算机科学与技术专业硕士在读, 计算机学院, 西北工业大学
 - *2021.09 - 2025.06*, 计算机科学与技术专业学士, 荣誉学院, 西北工业大学
 
+<h2 id="services">🎖️ 学术服务</h2>
+
+- **审稿人**: The ACM Web Conference (WWW)、International Conference on Learning Representations (ICLR)、AAAI Conference on Artificial Intelligence (AAAI)、[ACL Rolling Review (ARR)](https://aclrollingreview.org/)（ACL/EMNLP/NAACL 系列会议的滚动审稿机制）。
+
 <h2 id="contact-me">📩 联系方式</h2>
 
 欢迎与我联系，如果你有相似的学术兴趣。期待与你深入交流并探讨潜在的合作。
